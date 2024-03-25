@@ -20,9 +20,13 @@
 
 <img width="1361" alt="image" src="https://github.com/wingsvn/the-web-is-for-everyone-interactive-functionality/assets/144009709/1719d2a9-c093-4230-84f8-58831a9e53cf">
 
+Wordt niet door alle browsers ondersteund, fallback: waarschijnlijk een normale scroll.
+
 * linear-gradient:
 
 <img width="1375" alt="image" src="https://github.com/wingsvn/the-web-is-for-everyone-interactive-functionality/assets/144009709/cbc228c4-3814-4475-8f8f-80352f10ba28">
+
+oudere browsers ondersteunen dit niet.
 
 * transform:
 
@@ -32,5 +36,6 @@
 
 <img width="1362" alt="image" src="https://github.com/wingsvn/the-web-is-for-everyone-interactive-functionality/assets/144009709/3af531ac-d006-4b4c-b4b3-142762c8ecbe">
 
+wordt niet ondersteund door oudere browsers.
 
 
