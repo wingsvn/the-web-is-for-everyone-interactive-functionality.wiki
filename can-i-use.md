@@ -1,6 +1,3 @@
-* aria-label:
-
-<img width="1360" alt="image" src="https://github.com/wingsvn/the-web-is-for-everyone-interactive-functionality/assets/144009709/ef8a9ab1-340e-4f63-9f95-266123ab27b8">
 
 * form element:
 <img width="1365" alt="image" src="https://github.com/wingsvn/the-web-is-for-everyone-interactive-functionality/assets/144009709/042d81ec-ca62-4377-b970-56178749ba2e">
@@ -8,13 +5,6 @@
 * article element:
 
 <img width="1361" alt="image" src="https://github.com/wingsvn/the-web-is-for-everyone-interactive-functionality/assets/144009709/ff02ede3-cdb5-4508-a318-7cb8c6e87fc5">
-
-
-* type="submit":
-
-<img width="1361" alt="image" src="https://github.com/wingsvn/the-web-is-for-everyone-interactive-functionality/assets/144009709/ae77e2de-079e-442e-85df-6461d309009a">
-
-
 
 * scroll-snap-type:
 
